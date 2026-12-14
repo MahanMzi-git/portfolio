@@ -1,0 +1,105 @@
+/* Shared primitives. Apply these classes where new sections are introduced. */
+:where(a, button, input, select, textarea, [tabindex]):focus-visible {
+  outline: 3px solid var(--color-border-focus);
+  outline-offset: 3px;
+}
+
+:where(button, input, select, textarea) { font: inherit; }
+:where(button, a) { -webkit-tap-highlight-color: transparent; }
+
+.ui-button {
+  display: inline-flex;
+  min-block-size: var(--size-control-lg);
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  padding-block: var(--space-3);
+  padding-inline: var(--space-6);
+  border: var(--border-width) solid transparent;
+  border-radius: var(--radius-control);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-semibold);
+  line-height: var(--leading-tight);
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: var(--transition-interactive);
+}
+.ui-button--primary { color: var(--color-text-on-accent); background: var(--color-accent-strong); }
+.ui-button--primary:hover { background: var(--color-accent-strong-hover); box-shadow: var(--shadow-sm); }
+.ui-button--secondary { color: var(--color-accent-hover); background: transparent; border-color: var(--color-border-default); }
+.ui-button--secondary:hover { background: var(--color-accent-soft); border-color: var(--color-accent-hover); }
+.ui-button:active { transform: translateY(1px); }
+.ui-button:disabled, .ui-button[aria-disabled="true"] { opacity: 0.55; cursor: not-allowed; box-shadow: none; transform: none; }
+
+.ui-link { color: var(--color-accent-hover); text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
+.ui-link:hover { color: var(--color-cyan-400); }
+
+.ui-surface {
+  color: var(--color-text-primary);
+  background: var(--color-surface);
+  border: var(--border-width) solid var(--color-border-subtle);
+  border-radius: var(--radius-panel);
+  box-shadow: var(--shadow-xs);
+}
+.ui-surface--glass {
+  background: var(--color-surface-glass);
+  border-color: var(--color-border-subtle);
+  box-shadow: var(--shadow-glass);
+  -webkit-backdrop-filter: blur(16px) saturate(130%);
+  backdrop-filter: blur(16px) saturate(130%);
+}
+.ui-card { padding: var(--space-6); transition: var(--transition-interactive); }
+.ui-card:is(a, button):hover { border-color: var(--color-border-strong); box-shadow: var(--shadow-sm); }
+
+.ui-field { display: grid; gap: var(--space-2); min-inline-size: 0; }
+.ui-field label { color: var(--color-text-primary); font-size: var(--text-sm); font-weight: var(--weight-medium); }
+.ui-control {
+  inline-size: 100%;
+  min-block-size: var(--size-control-lg);
+  padding-block: var(--space-3);
+  padding-inline: var(--space-4);
+  color: var(--color-text-primary);
+  background: var(--color-surface-input);
+  border: var(--border-width) solid var(--color-border-default);
+  border-radius: var(--radius-control);
+  transition: var(--transition-color);
+}
+.ui-control::placeholder { color: var(--color-text-muted); opacity: 1; }
+.ui-control:hover { border-color: var(--color-border-strong); }
+.ui-control:disabled { color: var(--color-text-muted); background: var(--color-canvas-raised); cursor: not-allowed; }
+.ui-control[aria-invalid="true"] { border-color: var(--color-danger); }
+
+/* Floating navigation shell; existing content-specific link spacing stays in pfstyle.css. */
+.ui-glass-nav {
+  position: relative;
+  z-index: var(--layer-sticky);
+  padding-block: var(--space-3);
+  padding-inline: var(--space-4);
+  border: var(--border-width) solid var(--color-border-subtle);
+  border-radius: var(--radius-pill);
+  background: var(--color-surface-glass);
+  box-shadow: var(--shadow-glass);
+  -webkit-backdrop-filter: blur(16px) saturate(130%);
+  backdrop-filter: blur(16px) saturate(130%);
+}
+.ui-glass-nav :where(a)[aria-current="page"],
+.ui-glass-nav :where(a)[aria-current="location"] { color: var(--color-text-primary); }
+.ui-glass-nav :where(a):active { color: var(--color-cyan-400); }
+
+.ui-section-heading { display: grid; gap: var(--space-2); margin-block-end: var(--space-8); }
+.ui-section-heading h2 { color: var(--color-text-primary); font-size: var(--text-3xl); font-weight: var(--weight-bold); line-height: var(--leading-tight); }
+.ui-section-heading p { max-inline-size: 65ch; color: var(--color-text-secondary); font-size: var(--text-md); line-height: var(--leading-relaxed); }
+.ui-container { inline-size: min(100% - 2 * var(--page-gutter), var(--content-max)); margin-inline: auto; }
+.ui-stack { display: grid; gap: var(--space-6); }
+.ui-cluster { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); }
+
+@media (max-width: 40rem) {
+  .ui-glass-nav { border-radius: var(--radius-panel); }
+  .ui-card { padding: var(--space-4); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ui-button, .ui-card, .ui-control { transition: none; }
+  .ui-button:active { transform: none; }
+}
