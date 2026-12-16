@@ -111,16 +111,52 @@ motion. Pointer hover movement is limited to the portrait and also disabled
 under reduced motion.
 
 The navbar provides English/Persian buttons. English is the default; selecting
-Persian updates the document `lang` and `dir` and translates only hero/navbar
-strings. The choice is stored locally when storage is available. Sections below
-the hero remain English and their legacy layout has not been RTL adapted; this
-is a partial language switch pending a later content/localization phase.
+Persian updates the document language and translates the localized strings. The
+choice is stored locally when storage is available. The document direction stays
+LTR; Persian text runs receive their own language and direction attributes so
+the text reads correctly without mirroring layout.
 Responsive navigation wraps onto a separate row at tablet widths and uses a
 horizontal scroll row on compact mobile widths to avoid compressed controls.
 
 This phase reuses the already approved decorative portrait (empty alt remains
 intentional) and existing contact/project anchors. It does not add unsupported
 contact destinations or professional claims.
+
+## Phase 4 About and Skills
+
+The About and Skills content are separate sections in `index.html`. About uses a
+concise full-stack developer introduction, a problem-solving approach, and an
+independent-practice summary beginning November 2025 across web design, web
+development and software development. The Experience timeline includes the
+approved Freelance Software Developer entry from November 2025 to Present, with
+Freelance / Self-employed as the organization label and the three work areas as
+its description. It does not name clients or employers or add achievements.
+
+Skills are presented as five informational categories: Frontend, Backend,
+Database, AI & Machine Learning, and Tools & Engineering. They use only the skill
+names supplied for Phase 4; there are no proficiency ratings or interactive
+controls. Cards use the existing Ocean Blue semantic tokens, glass surface, and
+spacing/radius system, with a restrained pointer hover treatment. The grid moves
+from three columns to two and then one at the existing 64rem and 40rem breakpoints.
+
+The existing language switcher localizes user-facing copy throughout the page,
+including navigation, hero, About, Skills category headings, Projects
+descriptions/actions, Education and certification details, Experience, form
+labels, skip navigation and accessible labels. It updates in place without
+a reload and restores the original English `data-en` values when switching back.
+The document, sections, grids and navigation remain LTR in both languages;
+translated text nodes receive their own `lang` and `dir` attributes. Persian
+descriptions isolate embedded technical names and brands in LTR `<bdi>` runs.
+Project titles, university and company names, certification issuers, technology
+tags and external URLs remain English as approved. Metadata and ARIA/title
+attributes use the same localization data without changing layout direction.
+English remains the default. No framework, runtime dependency, font, or remote
+asset was introduced.
+
+The redundant “What I Do” capability section has been removed. DevOps is listed
+as an English LTR skill in the Tools & Engineering category alongside Git,
+Docker, Jenkins, OOP and Agile. Technical skill names remain English in both
+language modes.
 
 ## Future GitHub publication contract — not implemented
 

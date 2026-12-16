@@ -3,6 +3,7 @@ const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
 const languageButtons = document.querySelectorAll?.('[data-language]') ?? [];
 const translatedNodes = document.querySelectorAll?.('[data-en][data-fa]') ?? [];
+const localizedContainers = document.querySelectorAll?.('[data-localize-container]') ?? [];
 const languageStatus = document.getElementById?.('language-status');
 const heroCopy = document.querySelector?.('.hero-copy');
 const languageStoreKey = 'portfolio-language';
@@ -12,13 +13,47 @@ function setLanguage(language) {
   heroCopy?.setAttribute('data-copy-language', isPersian ? 'fa' : 'en');
   document.documentElement.lang = isPersian ? 'fa' : 'en';
   document.documentElement.dir = 'ltr';
+  localizedContainers.forEach((node) => {
+    node.lang = isPersian ? 'fa' : 'en';
+    node.dir = isPersian ? 'rtl' : 'ltr';
+  });
   translatedNodes.forEach((node) => {
-    node.textContent = isPersian ? node.dataset.fa : node.dataset.en;
+    const value = isPersian ? node.dataset.fa : node.dataset.en;
+    const attribute = node.dataset.localizeAttribute;
+    if (attribute) {
+      const localizedValue = value.replace(/\[\[([^\]]+)\]\]/g, '$1');
+      attribute.split(/\s+/).forEach((name) => node.setAttribute(name, localizedValue));
+      return;
+    }
+    if (!node.hasAttribute?.('data-localize-container')) {
+      const tokens = isPersian ? [...value.matchAll(/\[\[([^\]]+)\]\]/g)] : [];
+      if (!tokens.length) {
+        node.textContent = value;
+      } else {
+        const parts = value.split(/(\[\[[^\]]+\]\])/g);
+        const children = parts.map((part) => {
+          const token = part.match(/^\[\[([^\]]+)\]\]$/);
+          if (!token) return document.createTextNode(part);
+          const isolated = document.createElement('bdi');
+          isolated.lang = 'en';
+          isolated.dir = 'ltr';
+          isolated.textContent = token[1];
+          return isolated;
+        });
+        node.replaceChildren(...children);
+      }
+    }
+    node.lang = isPersian ? 'fa' : 'en';
+    node.dir = isPersian ? 'rtl' : 'ltr';
   });
   languageButtons.forEach((button) => {
     button.setAttribute('aria-pressed', String(button.dataset.language === language));
   });
-  if (languageStatus) languageStatus.textContent = isPersian ? 'زبان فارسی فعال شد' : 'English language selected';
+  if (languageStatus) {
+    languageStatus.textContent = isPersian ? 'زبان فارسی فعال شد' : 'English language selected';
+    languageStatus.lang = isPersian ? 'fa' : 'en';
+    languageStatus.dir = isPersian ? 'rtl' : 'ltr';
+  }
   try { window.localStorage.setItem(languageStoreKey, language); } catch { /* Storage can be unavailable in private contexts. */ }
 }
 
