@@ -12,7 +12,9 @@ PUBLIC_FILES = (
     'assets/css/tokens.css',
     'assets/css/components.css',
     'assets/css/hero.css',
+    'assets/css/projects-carousel.css',
     'assets/js/main.js',
+    'assets/js/projects-carousel.js',
     'assets/images/favicon.svg',
     'assets/images/hero-portrait.webp',
 )

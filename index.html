@@ -9,7 +9,8 @@
 <link rel="stylesheet" href="assets/css/tokens.css">
 <link rel="stylesheet" href="assets/css/components.css">
 <link rel="stylesheet" href="assets/css/hero.css">
-<link rel="stylesheet" href="pfstyle.css"></head>
+<link rel="stylesheet" href="pfstyle.css">
+<link rel="stylesheet" href="assets/css/projects-carousel.css"></head>
 <body>
   <a class="skip-link" href="#main-content" data-en="Skip to main content" data-fa="رفتن به محتوای اصلی">Skip to main content</a>
   <div class="frame">
@@ -105,89 +106,59 @@
       </div>
     </section>
 
-    <section class="projects-section" id="projects" dir="ltr">
+    <section class="projects-section" id="projects" dir="ltr" aria-labelledby="projects-title">
       <div class="section-heading">
-        <h2 data-en="Projects" data-fa="پروژه‌ها">Projects</h2>
+        <h2 id="projects-title" data-en="Projects" data-fa="پروژه‌ها">Projects</h2>
+        <p data-en="A selection of things I’ve built." data-fa="گزیده‌ای از چیزهایی که ساخته‌ام.">A selection of things I’ve built.</p>
       </div>
-
-      <div class="projects-grid">
-
-        <div class="project-card">
-          <div class="project-top">
-            <span class="project-icon">📊</span>
-            <div class="project-links">
-              <a href="https://github.com/MahanMzi-git/CI-CD-monitoring-dashboard" target="_blank" rel="noopener noreferrer" title="Open project repository on GitHub" aria-label="Open project repository on GitHub" data-en="Open project repository on GitHub" data-fa="بازکردن مخزن پروژه در [[GitHub]]" data-localize-attribute="title aria-label"><svg aria-hidden="true" focusable="false" class="icon-svg" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg></a>
+      <div class="project-carousel" data-project-carousel aria-roledescription="carousel" aria-label="Projects" title="Projects carousel" data-en="Projects" data-fa="پروژه‌ها" data-localize-attribute="aria-label title">
+        <div class="project-stage" aria-live="off">
+          <article class="project-card" data-project-card tabindex="0" data-index="0" aria-roledescription="slide">
+            <div class="project-preview" aria-hidden="true"><span class="preview-mark">KC</span><span class="preview-caption" data-en="Project image coming soon" data-fa="تصویر پروژه به‌زودی اضافه می‌شود">Project image coming soon</span></div>
+            <div class="project-card-body"><div class="project-meta"><span data-en="Public project" data-fa="پروژه عمومی">Public project</span><span lang="en" dir="ltr">Python</span></div>
+              <h3 data-en="cafe-menu-events" data-fa="[[cafe-menu-events]]">cafe-menu-events</h3><p data-en="A Persian café website for Khane Cinadia, featuring its menu, events, and stories with a nostalgic Iranian design." data-fa="وب‌سایت کافه‌ای ایرانی برای خانه سینادیا، با منو، رویدادها و روایت‌هایی در طراحی نوستالژیک ایرانی.">A Persian café website for Khane Cinadia, featuring its menu, events, and stories with a nostalgic Iranian design.</p>
             </div>
-          </div>
-          <h3 lang="en" dir="ltr">CI/CD Monitoring Dashboard</h3>
-          <p data-en="A real-time Jenkins CI/CD monitoring dashboard that visualizes build results, pipeline health, and deployment status. Connects to the Jenkins REST API and updates live every 10 seconds — no page refresh needed." data-fa="داشبوردی برای پایش لحظه‌ای [[Jenkins CI/CD]] که نتایج ساخت، سلامت خط لوله و وضعیت استقرار را نمایش می‌دهد. این داشبورد به [[Jenkins REST API]] متصل می‌شود و هر ۱۰ ثانیه بدون بارگذاری دوباره صفحه به‌روز می‌شود.">A real-time Jenkins CI/CD monitoring dashboard that visualizes build results, pipeline health, and deployment status. Connects to the Jenkins REST API and updates live every 10 seconds — no page refresh needed.</p>
-          <div class="tech-tags">
-            <span lang="en" dir="ltr">HTML5</span>
-            <span lang="en" dir="ltr">CSS3</span>
-            <span lang="en" dir="ltr">JavaScript</span>
-            <span lang="en" dir="ltr">Chart.js</span>
-            <span lang="en" dir="ltr">Jenkins API</span>
-          </div>
-          <a class="project-link" href="https://github.com/MahanMzi-git/CI-CD-monitoring-dashboard" target="_blank" rel="noopener noreferrer" data-en="View on GitHub →" data-fa="مشاهده در [[GitHub]] ←">View on GitHub →</a>
-        </div>
-
-        <div class="project-card">
-          <div class="project-top">
-            <span class="project-icon">✈️</span>
-            <div class="project-links">
-              <a href="https://github.com/frimoss/flexair-ios" target="_blank" rel="noopener noreferrer" title="Open project repository on GitHub" aria-label="Open project repository on GitHub" data-en="Open project repository on GitHub" data-fa="بازکردن مخزن پروژه در [[GitHub]]" data-localize-attribute="title aria-label"><svg aria-hidden="true" focusable="false" class="icon-svg" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg></a>
+          </article>
+          <article class="project-card" data-project-card tabindex="0" data-index="1" aria-roledescription="slide">
+            <div class="project-preview" aria-hidden="true"><span class="preview-mark">AS</span><span class="preview-caption" data-en="Project image coming soon" data-fa="تصویر پروژه به‌زودی اضافه می‌شود">Project image coming soon</span></div>
+            <div class="project-card-body"><div class="project-meta"><span data-en="Public project" data-fa="پروژه عمومی">Public project</span><span data-en="4 technologies" data-fa="۴ فناوری">4 technologies</span></div>
+              <h3 data-en="arman-shop" data-fa="[[arman-shop]]">arman-shop</h3><p data-en="A modular, full-stack e-commerce platform for children’s clothing, built with Django REST Framework, React, TypeScript, and PostgreSQL." data-fa="پلتفرم ماژولار فروشگاه آنلاین پوشاک کودک، ساخته‌شده با [[Django REST Framework]]، [[React]]، [[TypeScript]] و [[PostgreSQL]].">A modular, full-stack e-commerce platform for children’s clothing, built with Django REST Framework, React, TypeScript, and PostgreSQL.</p>
+              <div class="tech-tags"><span lang="en" dir="ltr">Django REST Framework</span><span lang="en" dir="ltr">React</span><span lang="en" dir="ltr">TypeScript</span><span lang="en" dir="ltr">PostgreSQL</span></div>
             </div>
-          </div>
-          <h3 lang="en" dir="ltr">Flexair — iOS Flight Booking App</h3>
-          <p data-en="A flight booking and management system with a native iOS app for customers and a web-based dashboard for admins, powered by Supabase and PostgreSQL for auth, realtime data, and storage." data-fa="سامانه‌ای برای رزرو و مدیریت پرواز، با برنامه بومی [[iOS]] برای مسافران و داشبورد وب برای مدیران؛ با پشتیبانی [[Supabase]] و [[PostgreSQL]] برای احراز هویت، داده‌های بلادرنگ و ذخیره‌سازی.">A flight booking and management system with a native iOS app for customers and a web-based dashboard for admins, powered by Supabase and PostgreSQL for auth, realtime data, and storage.</p>
-          <div class="tech-tags">
-            <span lang="en" dir="ltr">Swift</span>
-            <span lang="en" dir="ltr">SwiftUI</span>
-            <span lang="en" dir="ltr">PostgreSQL</span>
-            <span lang="en" dir="ltr">Supabase</span>
-            <span lang="en" dir="ltr">Flask</span>
-          </div>
-          <a class="project-link" href="https://github.com/frimoss/flexair-ios" target="_blank" rel="noopener noreferrer" data-en="View on GitHub →" data-fa="مشاهده در [[GitHub]] ←">View on GitHub →</a>
-        </div>
-
-        <div class="project-card">
-          <div class="project-top">
-            <span class="project-icon">🧑‍💻</span>
-            <div class="project-links">
-              <a href="https://github.com/MahanMzi-git/portfolio" target="_blank" rel="noopener noreferrer" title="Open project repository on GitHub" aria-label="Open project repository on GitHub" data-en="Open project repository on GitHub" data-fa="بازکردن مخزن پروژه در [[GitHub]]" data-localize-attribute="title aria-label"><svg aria-hidden="true" focusable="false" class="icon-svg" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg></a>
+          </article>
+          <article class="project-card" data-project-card tabindex="0" data-index="2" aria-roledescription="slide">
+            <div class="project-preview" aria-hidden="true"><span class="preview-mark">MUZE</span><span class="preview-caption" data-en="Project image coming soon" data-fa="تصویر پروژه به‌زودی اضافه می‌شود">Project image coming soon</span></div>
+            <div class="project-card-body"><div class="project-meta"><span data-en="Private project" data-fa="پروژه خصوصی">Private project</span></div>
+              <h3 data-en="MUZE-by-MZIco" data-fa="[[MUZE-by-MZIco]]">MUZE-by-MZIco</h3><p data-en="A personal music platform with online and offline playback, smart library management, and a seamless listening experience. Built by MZIco." data-fa="پلتفرم موسیقی شخصی با پخش آنلاین و آفلاین، مدیریت هوشمند کتابخانه و تجربه شنیداری یکپارچه؛ ساخته‌شده توسط [[MZIco]].">A personal music platform with online and offline playback, smart library management, and a seamless listening experience. Built by MZIco.</p>
             </div>
-          </div>
-          <h3 lang="en" dir="ltr">Personal Portfolio</h3>
-          <p data-en="This very site — a dark, glassy personal portfolio built from scratch to showcase my projects and skills, with a fully responsive layout and custom-built components." data-fa="این وب‌سایت، نمونه‌کار شخصی با طراحی تیره و شیشه‌ای است که از ابتدا ساخته شده تا پروژه‌ها و مهارت‌هایم را نمایش دهد؛ با چیدمانی سازگار با اندازه‌های مختلف صفحه و اجزای اختصاصی.">This very site — a dark, glassy personal portfolio built from scratch to showcase my projects and skills, with a fully responsive layout and custom-built components.</p>
-          <div class="tech-tags">
-            <span lang="en" dir="ltr">HTML5</span>
-            <span lang="en" dir="ltr">CSS3</span>
-            <span lang="en" dir="ltr">Git</span>
-            <span lang="en" dir="ltr">GitHub Pages</span>
-          </div>
-          <a class="project-link" href="https://github.com/MahanMzi-git/portfolio" target="_blank" rel="noopener noreferrer" data-en="View on GitHub →" data-fa="مشاهده در [[GitHub]] ←">View on GitHub →</a>
-        </div>
-
-        <div class="project-card">
-          <div class="project-top">
-            <span class="project-icon">🎓</span>
-            <div class="project-links">
-              <a href="https://github.com/Neginadg/university-event-manager" target="_blank" rel="noopener noreferrer" title="Open project repository on GitHub" aria-label="Open project repository on GitHub" data-en="Open project repository on GitHub" data-fa="بازکردن مخزن پروژه در [[GitHub]]" data-localize-attribute="title aria-label"><svg aria-hidden="true" focusable="false" class="icon-svg" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg></a>
+          </article>
+          <article class="project-card" data-project-card tabindex="0" data-index="3" aria-roledescription="slide">
+            <div class="project-preview" aria-hidden="true"><span class="preview-mark">PO</span><span class="preview-caption" data-en="Project image coming soon" data-fa="تصویر پروژه به‌زودی اضافه می‌شود">Project image coming soon</span></div>
+            <div class="project-card-body"><div class="project-meta"><span data-en="Public project" data-fa="پروژه عمومی">Public project</span><span lang="en" dir="ltr">JavaScript</span></div>
+              <h3 data-en="perfume-onlineshop" data-fa="[[perfume-onlineshop]]">perfume-onlineshop</h3><p data-en="An e-commerce perfume store." data-fa="فروشگاه آنلاین عطر.">An e-commerce perfume store.</p>
             </div>
-          </div>
-          <h3 lang="en" dir="ltr">University Event Manager</h3>
-          <p data-en="A platform that helps students, instructors, and organizers manage university events — with role-based authentication, event listings, an organizer dashboard, and an AI-assisted chatbot currently in progress." data-fa="این پلتفرم به دانشجویان، مدرسان و برگزارکنندگان کمک می‌کند رویدادهای دانشگاهی را مدیریت کنند؛ امکانات آن شامل احراز هویت مبتنی بر نقش، فهرست رویدادها، داشبورد برگزارکننده و چت‌باتی با کمک [[AI]] است که توسعه آن ادامه دارد.">A platform that helps students, instructors, and organizers manage university events — with role-based authentication, event listings, an organizer dashboard, and an AI-assisted chatbot currently in progress.</p>
-          <div class="tech-tags">
-            <span lang="en" dir="ltr">Django</span>
-            <span lang="en" dir="ltr">React</span>
-            <span lang="en" dir="ltr">Node.js</span>
-            <span lang="en" dir="ltr">TypeScript</span>
-            <span lang="en" dir="ltr">Tailwind</span>
-            <span lang="en" dir="ltr">MongoDB</span>
-          </div>
-          <a class="project-link" href="https://github.com/Neginadg/university-event-manager" target="_blank" rel="noopener noreferrer" data-en="View on GitHub →" data-fa="مشاهده در [[GitHub]] ←">View on GitHub →</a>
+          </article>
+          <article class="project-card" data-project-card tabindex="0" data-index="4" aria-roledescription="slide">
+            <div class="project-preview" aria-hidden="true"><span class="preview-mark">FA</span><span class="preview-caption" data-en="Project image coming soon" data-fa="تصویر پروژه به‌زودی اضافه می‌شود">Project image coming soon</span></div>
+            <div class="project-card-body"><div class="project-meta"><span data-en="Private project" data-fa="پروژه خصوصی">Private project</span><span data-en="3 technologies" data-fa="۳ فناوری">3 technologies</span></div>
+              <h3 data-en="FlexAir_ios" data-fa="[[FlexAir_ios]]">FlexAir_ios</h3><p data-en="FlexAir — iOS airline search and booking app built with Swift, Java Spring Boot, and PostgreSQL. Find and compare flights easily." data-fa="فلکس‌ایر — برنامه iOS برای جست‌وجو و رزرو پرواز، ساخته‌شده با [[Swift]]، [[Java Spring Boot]] و [[PostgreSQL]]. پروازها را به‌آسانی پیدا و مقایسه کنید.">FlexAir — iOS airline search and booking app built with Swift, Java Spring Boot, and PostgreSQL. Find and compare flights easily.</p>
+              <div class="tech-tags"><span lang="en" dir="ltr">Swift</span><span lang="en" dir="ltr">Java Spring Boot</span><span lang="en" dir="ltr">PostgreSQL</span></div>
+            </div>
+          </article>
         </div>
-
+        <div class="carousel-controls">
+          <button type="button" class="carousel-arrow" data-carousel-prev aria-label="Previous project" data-en="Previous project" data-fa="پروژه قبلی" data-localize-attribute="aria-label"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg></button>
+          <div class="carousel-picker" role="group" aria-label="Choose a project" data-en="Choose a project" data-fa="انتخاب پروژه" data-localize-attribute="aria-label">
+            <button type="button" data-carousel-pick="0" aria-label="Show cafe-menu-events" aria-pressed="false" data-en="Show cafe-menu-events" data-fa="نمایش cafe-menu-events" data-localize-attribute="aria-label"></button>
+            <button type="button" data-carousel-pick="1" aria-label="Show arman-shop" aria-pressed="false" data-en="Show arman-shop" data-fa="نمایش arman-shop" data-localize-attribute="aria-label"></button>
+            <button type="button" data-carousel-pick="2" aria-label="Show MUZE-by-MZIco" aria-pressed="false" data-en="Show MUZE-by-MZIco" data-fa="نمایش MUZE-by-MZIco" data-localize-attribute="aria-label"></button>
+            <button type="button" data-carousel-pick="3" aria-label="Show perfume-onlineshop" aria-pressed="false" data-en="Show perfume-onlineshop" data-fa="نمایش perfume-onlineshop" data-localize-attribute="aria-label"></button>
+            <button type="button" data-carousel-pick="4" aria-label="Show FlexAir_ios" aria-pressed="false" data-en="Show FlexAir_ios" data-fa="نمایش FlexAir_ios" data-localize-attribute="aria-label"></button>
+          </div>
+          <span class="carousel-count" aria-live="polite">1 / 5</span>
+          <button type="button" class="carousel-arrow" data-carousel-next aria-label="Next project" data-en="Next project" data-fa="پروژه بعدی" data-localize-attribute="aria-label"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></button>
+        </div>
+        <p class="visually-hidden" data-carousel-announcement aria-live="polite" data-en="Project 1 of 5: cafe-menu-events" data-fa="پروژه ۱ از ۵: cafe-menu-events">Project 1 of 5: cafe-menu-events</p>
       </div>
     </section>
 
@@ -329,6 +300,7 @@
       </svg>
     </button>
     <script src="assets/js/main.js" defer></script>
+    <script src="assets/js/projects-carousel.js" defer></script>
   </div>
 </body>
 </html>
