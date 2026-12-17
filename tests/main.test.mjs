@@ -143,8 +143,13 @@ test('all visible section copy and controls have Persian localization or an appr
     const duplicates = names.filter((name, index) => names.indexOf(name) !== index);
     assert.deepEqual(duplicates, [], `duplicate HTML attribute prevents browser parsing: ${tag.slice(0, 120)}`);
   }
-  assert.equal((html.match(/aria-label="Open project repository on GitHub"/g) ?? []).length, 4,
-    'every icon-only project repository link needs a localized accessible name');
+  const approvedProjects = ['cafe-menu-events', 'arman-shop', 'MUZE-by-MZIco', 'perfume-onlineshop', 'FlexAir_ios'];
+  for (const project of approvedProjects) {
+    assert.equal((html.match(new RegExp(`<h3[^>]*>\\s*${project}\\s*</h3>`, 'g')) ?? []).length, 1,
+      `${project} appears exactly once in the carousel`);
+  }
+  assert.equal((html.match(/class="project-link"/g) ?? []).length, 0,
+    'unconfirmed repository URLs are not presented as project links');
   assert.match(sourceCss, /\[lang="fa"\]\[dir="rtl"\]\s*\{\s*text-align:\s*right;/);
   assert.match(sourceCss, /\.language-switch \[lang="fa"\]\[dir="rtl"\]\s*\{\s*text-align:\s*center;/);
 });
